@@ -1,42 +1,44 @@
 # IoT-Enabled Smart Agriculture Monitoring System
 
-This project is an explainable smart-agriculture prototype for SIH. It combines
-sensor-driven irrigation monitoring with **Phase 2 satellite-style vegetation
-monitoring**. It supports a complete Python simulation, a polished Streamlit
-dashboard, machine-learning diagnostics, and an optional ESP32 implementation.
+This project is an explainable smart-agriculture prototype for SIH. It uses one
+real agricultural study area in Maddur, Mandya district, Karnataka, and
+combines a real Sentinel-2 observation with real Open-Meteo weather data. The
+dashboard calculates NDVI from Sentinel-2 Red and NIR pixels and produces
+explainable crop-stress decision support.
 
 ## What the Project Does
 
-The system generates or reads five environmental measurements:
+The system reads or calculates:
 
-- Soil moisture
+- Model/reanalysis soil moisture estimate
 - Temperature
 - Humidity
 - Light intensity
-- Water-tank level
-- Sentinel-2-style Band 4 (Red) and Band 8 (NIR) reflectance
+- Evapotranspiration
+- Sentinel-2 Band 4 (Red) and Band 8 (NIR) reflectance
 
 The decision engine uses the measurements to:
 
-- Turn the irrigation pump ON or OFF
-- Detect conditions such as dry soil, high temperature, low humidity, low
-	light, and low water level
-- Record every reading, pump state, and alert in `data/sensor_log.csv`
-- Calculate NDVI and translate it into an understandable vegetation-health signal
+- Calculate NDVI from actual satellite observations
+- Classify vegetation health from the calculated NDVI
+- Combine NDVI and environmental observations into a transparent stress analysis
+- Show provenance, acquisition time, location, and unavailable fields honestly
 
 The project has two decision modes:
 
-- **Rules mode:** Uses configured thresholds and is available immediately.
-- **ML mode:** Uses a trained Decision Tree classifier. A Logistic Regression
-	model is also trained for comparison.
+- **Real-data mode:** Uses public Sentinel-2 and Open-Meteo data without API
+	credentials.
+- **Legacy rules/ML mode:** The original sensor simulator and classifier remain
+	available for Phase 1 experimentation, but they are not used by the real-data
+	dashboard.
 
 ## Project Structure
 
 ```text
-main.py                         Python simulation entry point
+main.py                         Legacy Python simulation entry point
 requirements.txt                Python dependencies
-python_simulation/              Sensor/satellite simulators, NDVI, rules, logger, ML
-dashboard/dashboard_app.py     Judge-ready Streamlit monitoring dashboard
+python_simulation/              Real ingestion, NDVI, analysis, and legacy modules
+dashboard/dashboard_app.py     Real-data Streamlit monitoring dashboard
 data/                           Sensor logs and training data
 outputs/                        Trained model and model metadata
 arduino_code/                   ESP32 and MQTT implementation
@@ -51,7 +53,7 @@ docs/phase-2-satellite.md       Sentinel-2 / Red-NIR / NDVI explanation
 - `pip`
 - macOS, Linux, or Windows
 
-Real hardware is not required for the Python simulation or dashboard.
+Real hardware and private API credentials are not required for the prototype.
 
 ## Setup
 
@@ -69,10 +71,78 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-## Run the Simulation
+## Run the Real-Data Pipeline
 
-Run the default simulation. It generates 10 readings at one-second intervals
-and appends them to `data/sensor_log.csv`:
+The selected prototype study area is **Maddur Agricultural Study Area** in
+Mandya district, Karnataka (`12.5794, 77.0422`). Its crop is labeled
+`Demonstration crop assumption: paddy`; this is not claimed ground truth for a
+specific farmer or field.
+
+Run the ingestion pipeline from the project root:
+
+```bash
+python python_simulation/real_pipeline.py
+```
+
+The pipeline:
+
+1. Retrieves current weather and environmental values from Open-Meteo.
+2. Searches the public Sentinel-2 L2A STAC catalog for the latest suitable
+	observation near the study area.
+3. Reads the actual B04 (Red) and B08 (NIR) cloud-optimized GeoTIFF pixels.
+4. Calculates `NDVI = (NIR - Red) / (NIR + Red)`.
+5. Stores the assessment and provenance in `data/real/latest_assessment.json`.
+
+Train the visible AI baseline after the real-data pipeline:
+
+```bash
+python python_simulation/real_ml.py
+```
+
+The model uses the public **UAV-Based Multispectral Maize Dataset for Water
+Stress and Rust Detection (Subset)** from Zenodo record
+[19108517](https://doi.org/10.5281/zenodo.19108517). It is real UAV field
+imagery, licensed **CC BY 4.0**, and provides labeled `healthy`, `low_stress`,
+`high_stress`, `rust`, and `bare_soil` patch classes. The prototype trains only
+on the first three crop-condition classes and extracts mean spectral features:
+NDVI, Red, NIR, and red-edge reflectance.
+
+This dataset is not a perfect match for Maddur: it is UAV maize imagery, while
+the current study area uses Sentinel-2 and a clearly labeled demonstration crop
+assumption. The dashboard therefore labels the Random Forest as a transfer
+baseline and reports held-out dataset metrics as non-field-validated. Current
+prediction probabilities come directly from `predict_proba()`; no confidence or
+metrics are hardcoded.
+
+No random or synthetic fallback is used. If a source fails, the dashboard
+shows the last available real observation or `Data unavailable`.
+
+## Start the Dashboard
+
+Run the pipeline first, then start Streamlit:
+
+```bash
+python python_simulation/real_pipeline.py
+python python_simulation/real_ml.py
+streamlit run dashboard/dashboard_app.py
+```
+
+Open the local URL shown by Streamlit, usually `http://localhost:8501`.
+The dashboard uses a persistent sidebar to navigate between Overview, Satellite
+Intelligence, Weather & Environment, Soil Intelligence, AI / ML Intelligence,
+Crop Stress & Risk, Recommendations, and Data Sources. With one satellite
+observation, it correctly displays that an NDVI trend is unavailable.
+
+The AI / ML page runs the saved Random Forest against the current real
+Sentinel-2 spectral features and displays the actual prediction probabilities,
+feature importances, held-out metrics, and confusion matrix. Weather values are
+shown as environmental context because the licensed training dataset does not
+provide matching weather fields; they are not silently claimed as model inputs.
+
+## Legacy Simulation
+
+The original Phase 1 simulator is retained for development experiments. It
+uses synthetic values and must not be presented as real farm evidence:
 
 ```bash
 python main.py
@@ -87,7 +157,7 @@ python main.py --scenario dry_soil --cycles 20 --interval 0.5
 # Test other scenarios: normal, hot_day, low_water, or night
 python main.py --scenario hot_day --cycles 10
 
-# Run the simulation with the trained ML model
+# Run the legacy simulation with the trained ML model
 python main.py --mode ml --cycles 20 --interval 0.5
 ```
 
@@ -100,7 +170,7 @@ Available options:
 --mode       rules | ml (default: rules)
 ```
 
-## Train the ML Model
+## Legacy ML Model
 
 The training script creates a fresh synthetic dataset of 1,200 records, trains
 Decision Tree and Logistic Regression classifiers, evaluates both models, and
@@ -119,46 +189,25 @@ Generated files:
 Run training before using `--mode ml`. If the model is unavailable, `main.py`
 falls back to rules mode for that cycle.
 
-## Start the Dashboard
+## Satellite / Multispectral Component
 
-First generate sensor data if `data/sensor_log.csv` is empty:
-
-```bash
-python main.py --cycles 20 --interval 0.5
-```
-
-Start the Streamlit dashboard from the project root:
-
-```bash
-streamlit run dashboard/dashboard_app.py
-```
-
-Open the local URL shown by Streamlit, usually `http://localhost:8501`.
-The dashboard displays a farm overview, NDVI evidence, sensor trends,
-recommendations, explainable rules/ML comparison, and prototype data evidence.
-It clearly labels the Phase 2 spectral inputs as simulated until a live
-Sentinel-2 data connector is added.
-
-## Phase 2: Satellite / Multispectral Component
-
-Phase 2 is complete as a demonstrable, data-source-independent NDVI pipeline:
+The real-data pipeline implements the NDVI flow:
 
 ```text
 Band 4 (Red) + Band 8 (NIR) -> NDVI -> Vegetation health -> Dashboard
 ```
 
-The current simulator generates realistic-looking Red/NIR reflectance for
-normal, dry-soil, and hot-day scenarios. Dry conditions gradually lower NIR and
-raise Red, creating a declining NDVI trend. This gives a repeatable demo while
-keeping the implementation simple. See [Phase 2 satellite guide](docs/phase-2-satellite.md)
-for the formula, Sentinel-2 explanation, limitations, and next integration step.
+Sentinel-2 B04/B08 values are sampled from a public cloud-hosted product. See
+[docs/phase-2-satellite.md](docs/phase-2-satellite.md) for the formula and
+interpretation. A time series is intentionally not shown when only one real
+observation is available.
 
-## Phase 3: Sensor + Satellite Fusion
+## Explainable Stress Analysis
 
-Phase 3 combines the NDVI trend with soil moisture, temperature, and humidity
-to identify an explainable **likely crop-stress pattern**. For example, dry
-soil plus a falling NDVI becomes “Likely water stress,” rather than a vague
-“crop unhealthy” label. See [Phase 3 fusion guide](docs/phase-3-sensor-satellite-fusion.md).
+The analysis combines NDVI with Open-Meteo temperature and modelled soil
+moisture to identify an explainable **possible crop-stress pattern**. It does
+not claim causality or replace field verification. See
+[docs/phase-3-sensor-satellite-fusion.md](docs/phase-3-sensor-satellite-fusion.md).
 
 ## Optional ESP32 Version
 

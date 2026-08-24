@@ -6,7 +6,11 @@ venv/
 
 # Data outputs (keep folder, ignore generated logs if desired)
 data/*_backup.csv
-data/*_legacy.csv
+data/*_legacy*.csv
+data/real/maize_stress_subset.zip
+data/real/ml_dataset/
+outputs/crop_stress_model.pkl
+outputs/crop_stress_model_metadata.json
 
 # Environment / secrets
 .env

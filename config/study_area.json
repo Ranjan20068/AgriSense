@@ -1,0 +1,11 @@
+{
+  "name": "Maddur Agricultural Study Area",
+  "latitude": 12.5794,
+  "longitude": 77.0422,
+  "district": "Mandya",
+  "state": "Karnataka",
+  "country": "India",
+  "crop_label": "Demonstration crop assumption: paddy",
+  "field_area_hectares": null,
+  "boundary": null
+}

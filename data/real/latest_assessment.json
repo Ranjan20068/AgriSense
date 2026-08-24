@@ -1,0 +1,97 @@
+{
+  "study_area": {
+    "name": "Maddur Agricultural Study Area",
+    "latitude": 12.5794,
+    "longitude": 77.0422,
+    "district": "Mandya",
+    "state": "Karnataka",
+    "country": "India",
+    "crop_label": "Demonstration crop assumption: paddy",
+    "field_area_hectares": null,
+    "boundary": null
+  },
+  "weather": {
+    "source": "Open-Meteo",
+    "retrieved_at": "2026-08-21T09:46:11.805990+00:00",
+    "observation_time": "2026-08-21T15:15",
+    "latitude": 12.54833,
+    "longitude": 77.061485,
+    "temperature_c": 30.8,
+    "humidity_percent": 46,
+    "precipitation_mm": 0.0,
+    "wind_speed_kmh": 17.4,
+    "soil_temperature_c": 34.0,
+    "soil_moisture_m3_m3": 0.136,
+    "daily_rainfall_mm": 2.0,
+    "evapotranspiration_mm": 5.04,
+    "daily_history": [
+      {
+        "date": "2026-08-14",
+        "temperature_c": 25.9,
+        "rainfall_mm": 2.0
+      },
+      {
+        "date": "2026-08-15",
+        "temperature_c": 26.4,
+        "rainfall_mm": 0.3
+      },
+      {
+        "date": "2026-08-16",
+        "temperature_c": 26.5,
+        "rainfall_mm": 2.2
+      },
+      {
+        "date": "2026-08-17",
+        "temperature_c": 26.0,
+        "rainfall_mm": 1.3
+      },
+      {
+        "date": "2026-08-18",
+        "temperature_c": 25.5,
+        "rainfall_mm": 3.7
+      },
+      {
+        "date": "2026-08-19",
+        "temperature_c": 25.3,
+        "rainfall_mm": 4.7
+      },
+      {
+        "date": "2026-08-20",
+        "temperature_c": 25.6,
+        "rainfall_mm": 4.3
+      },
+      {
+        "date": "2026-08-21",
+        "temperature_c": 25.3,
+        "rainfall_mm": 1.0
+      }
+    ]
+  },
+  "weather_status": "live",
+  "satellite": {
+    "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+    "observation_date": "2026-06-01",
+    "red_reflectance": 0.5932,
+    "nir_reflectance": 0.6664,
+    "red_edge_reflectance": 0.6676,
+    "ndvi": 0.058,
+    "crop_health": "Critical",
+    "health_detail": "Sparse vegetation or significant stress",
+    "product_id": "S2B_MSIL2A_20260601T050649_R019_T43PGP_20260601T085146",
+    "cloud_cover": 23.692748,
+    "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_TCI_10m.tif",
+    "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B04_10m.tif",
+    "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B03_10m.tif",
+    "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B02_10m.tif",
+    "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B08_10m.tif",
+    "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R20m/T43PGP_20260601T050649_B05_20m.tif",
+    "latitude": 12.5794,
+    "longitude": 77.0422
+  },
+  "assessment": {
+    "risk": "High",
+    "cause": "Possible water-related crop stress",
+    "evidence": "Low modelled soil moisture estimate and low NDVI",
+    "recommendation": "Verify field soil moisture and consider irrigation according to crop requirements."
+  }
+}

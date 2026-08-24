@@ -27,6 +27,7 @@ sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "python
 from sensor_simulator import SensorSimulator
 from satellite_simulator import SatelliteSimulator
 from stress_analysis import assess_crop_stress
+from pest_risk import assess_pest_risk
 from threshold_logic import evaluate
 from ml_logic import evaluate_ml
 from data_logger import DataLogger
@@ -78,6 +79,7 @@ def main():
         sat_reading = sat_sim.read_all()
         ndvi_history.append(sat_reading["ndvi"])
         stress_result = assess_crop_stress(reading, sat_reading, ndvi_history)
+        pest_result = assess_pest_risk(reading, stress_result)
         
         if args.mode == "ml":
             try:
@@ -103,6 +105,7 @@ def main():
         print(f"  Spectral Bands: Red={sat_reading['band_4_red']}, NIR={sat_reading['band_8_nir']}")
         print(f"  Crop Stress   : {stress_result['crop_stress']} — {stress_result['likely_cause']}")
         print(f"  Evidence      : {stress_result['stress_evidence']}")
+        print(f"  Pest Risk     : {pest_result['pest_risk']}% ({pest_result['pest_risk_level']})")
         print(f"  Pump Status   : {'ON' if pump_state else 'OFF'}")
 
         if alerts:
@@ -111,7 +114,7 @@ def main():
         else:
             print("  >> Status: Normal - no alerts")
 
-        logger.log(reading, pump_state, alerts, sat_reading, stress_result)
+        logger.log(reading, pump_state, alerts, sat_reading, stress_result, pest_result)
 
         if cycle < args.cycles:
             time.sleep(args.interval)
