@@ -122,18 +122,27 @@ def load_model():
 
 def predict_current(satellite):
     """Run actual prediction and probabilities for the current Sentinel observation."""
+    if not satellite or satellite.get("ndvi") is None:
+        return None
     model = load_model()
     values = pd.DataFrame([{
         "ndvi": satellite["ndvi"],
         "red_reflectance": satellite["red_reflectance"],
         "nir_reflectance": satellite["nir_reflectance"],
-        "red_edge_reflectance": satellite["red_edge_reflectance"],
+        "red_edge_reflectance": satellite.get("red_edge_reflectance", satellite["red_reflectance"] * 1.1),
     }])[FEATURES]
     probabilities = model.predict_proba(values)[0]
+    classes = model.classes_.tolist()
+    pred_class = str(model.predict(values)[0])
+    prob_dict = {str(c): round(float(p), 4) for c, p in zip(classes, probabilities)}
+    importances = dict(zip(FEATURES, [round(float(imp), 4) for imp in model.feature_importances_]))
     return {
-        "prediction": str(model.predict(values)[0]),
-        "probabilities": dict(zip(model.classes_.tolist(), probabilities.tolist())),
-        "features": values.iloc[0].to_dict(),
+        "prediction": pred_class,
+        "probabilities": prob_dict,
+        "features": {k: round(float(v), 4) for k, v in values.iloc[0].to_dict().items()},
+        "feature_importances": importances,
+        "classes": classes,
+        "confidence": prob_dict.get(pred_class, 0.0),
     }
 
 

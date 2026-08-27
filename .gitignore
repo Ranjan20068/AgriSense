@@ -22,3 +22,14 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+
+# Local database
+data/*.db
+
+# Generated model artifacts
+outputs/*.pkl
+outputs/*_metadata.json
+
+# Local/generated image datasets
+data/real/sample_leaves/
+data/real/plantvillage_subset/

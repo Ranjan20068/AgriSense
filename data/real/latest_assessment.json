@@ -1,97 +1,547 @@
 {
   "study_area": {
-    "name": "Maddur Agricultural Study Area",
-    "latitude": 12.5794,
-    "longitude": 77.0422,
-    "district": "Mandya",
-    "state": "Karnataka",
+    "id": "jalgaon",
+    "name": "Raver Banana Agricultural Study Area",
+    "taluka": "Raver",
+    "district": "Jalgaon",
+    "state": "Maharashtra",
     "country": "India",
-    "crop_label": "Demonstration crop assumption: paddy",
-    "field_area_hectares": null,
-    "boundary": null
+    "latitude": 21.248,
+    "longitude": 75.972,
+    "crop_name": "Banana",
+    "crop_variety": "Grand Naine (G9)",
+    "crop_type": "Cash Crop / Fruit",
+    "crop_label": "Horticulture: Banana (Vegetative / Bunch Formation)",
+    "season": "Annual / Mrig Bahar",
+    "field_area_hectares": 2.0,
+    "soil_type": "Deep Black Clayey Soil (Deep Vertisol)",
+    "irrigation_type": "Drip & Micro-sprinkler",
+    "primary_vulnerabilities": [
+      "Sigatoka Leaf Spot",
+      "High Temperature Heat Stress (>40\u00b0C)",
+      "Soil Moisture Deficit"
+    ],
+    "key_thresholds": {
+      "favourable_temp_min": 25.0,
+      "favourable_temp_max": 38.0,
+      "favourable_humidity_min": 75.0,
+      "critical_soil_moisture_dry": 0.18
+    }
   },
   "weather": {
-    "source": "Open-Meteo",
-    "retrieved_at": "2026-08-21T09:46:11.805990+00:00",
-    "observation_time": "2026-08-21T15:15",
-    "latitude": 12.54833,
-    "longitude": 77.061485,
-    "temperature_c": 30.8,
-    "humidity_percent": 46,
+    "source": "Open-Meteo (ECMWF IFS / ERA5-Land Reanalysis)",
+    "retrieved_at": "2026-08-27T12:40:27.727611+00:00",
+    "observation_time": "2026-08-27T18:00",
+    "latitude": 21.265377,
+    "longitude": 75.9776,
+    "temperature_c": 28.4,
+    "humidity_percent": 72,
     "precipitation_mm": 0.0,
-    "wind_speed_kmh": 17.4,
-    "soil_temperature_c": 34.0,
-    "soil_moisture_m3_m3": 0.136,
-    "daily_rainfall_mm": 2.0,
-    "evapotranspiration_mm": 5.04,
+    "wind_speed_kmh": 11.0,
+    "vpd_kpa": 1.083,
+    "soil_temperature_c": 27.4,
+    "soil_temperature_surface_c": 27.4,
+    "soil_temperature_deep_c": 30.5,
+    "soil_moisture_m3_m3": 0.18,
+    "soil_moisture_0_to_1cm": 0.18,
+    "soil_moisture_1_to_3cm": 0.203,
+    "soil_moisture_3_to_9cm": 0.228,
+    "soil_moisture_9_to_27cm": 0.249,
+    "soil_moisture_surface_m3_m3": 0.1915,
+    "soil_moisture_rootzone_m3_m3": 0.2385,
+    "daily_rainfall_mm": 0.4,
+    "evapotranspiration_mm": 4.7,
+    "rain_sum_7d_mm": 10.3,
+    "et0_sum_7d_mm": 30.89,
     "daily_history": [
       {
+        "date": "2026-08-13",
+        "temperature_c": 26.7,
+        "temp_max_c": 30.7,
+        "temp_min_c": 23.8,
+        "rainfall_mm": 0.4,
+        "et0_mm": 4.7
+      },
+      {
         "date": "2026-08-14",
-        "temperature_c": 25.9,
-        "rainfall_mm": 2.0
+        "temperature_c": 26.4,
+        "temp_max_c": 30.6,
+        "temp_min_c": 24.2,
+        "rainfall_mm": 0.5,
+        "et0_mm": 3.46
       },
       {
         "date": "2026-08-15",
-        "temperature_c": 26.4,
-        "rainfall_mm": 0.3
+        "temperature_c": 25.7,
+        "temp_max_c": 28.6,
+        "temp_min_c": 23.7,
+        "rainfall_mm": 12.7,
+        "et0_mm": 2.16
       },
       {
         "date": "2026-08-16",
-        "temperature_c": 26.5,
-        "rainfall_mm": 2.2
+        "temperature_c": 27.0,
+        "temp_max_c": 30.5,
+        "temp_min_c": 24.1,
+        "rainfall_mm": 0.6,
+        "et0_mm": 4.82
       },
       {
         "date": "2026-08-17",
         "temperature_c": 26.0,
-        "rainfall_mm": 1.3
+        "temp_max_c": 29.4,
+        "temp_min_c": 24.6,
+        "rainfall_mm": 2.5,
+        "et0_mm": 3.01
       },
       {
         "date": "2026-08-18",
-        "temperature_c": 25.5,
-        "rainfall_mm": 3.7
+        "temperature_c": 26.7,
+        "temp_max_c": 30.4,
+        "temp_min_c": 24.2,
+        "rainfall_mm": 0.6,
+        "et0_mm": 4.41
       },
       {
         "date": "2026-08-19",
-        "temperature_c": 25.3,
-        "rainfall_mm": 4.7
+        "temperature_c": 27.4,
+        "temp_max_c": 31.6,
+        "temp_min_c": 24.3,
+        "rainfall_mm": 0.1,
+        "et0_mm": 5.13
       },
       {
         "date": "2026-08-20",
-        "temperature_c": 25.6,
-        "rainfall_mm": 4.3
+        "temperature_c": 27.1,
+        "temp_max_c": 30.7,
+        "temp_min_c": 24.7,
+        "rainfall_mm": 1.8,
+        "et0_mm": 4.18
       },
       {
         "date": "2026-08-21",
-        "temperature_c": 25.3,
-        "rainfall_mm": 1.0
+        "temperature_c": 27.1,
+        "temp_max_c": 30.8,
+        "temp_min_c": 24.2,
+        "rainfall_mm": 1.9,
+        "et0_mm": 4.88
+      },
+      {
+        "date": "2026-08-22",
+        "temperature_c": 27.2,
+        "temp_max_c": 31.0,
+        "temp_min_c": 24.3,
+        "rainfall_mm": 0.7,
+        "et0_mm": 4.65
+      },
+      {
+        "date": "2026-08-23",
+        "temperature_c": 27.5,
+        "temp_max_c": 31.6,
+        "temp_min_c": 24.6,
+        "rainfall_mm": 1.3,
+        "et0_mm": 4.36
+      },
+      {
+        "date": "2026-08-24",
+        "temperature_c": 27.6,
+        "temp_max_c": 30.9,
+        "temp_min_c": 24.3,
+        "rainfall_mm": 1.7,
+        "et0_mm": 4.65
+      },
+      {
+        "date": "2026-08-25",
+        "temperature_c": 26.7,
+        "temp_max_c": 30.3,
+        "temp_min_c": 24.6,
+        "rainfall_mm": 3.7,
+        "et0_mm": 3.28
+      },
+      {
+        "date": "2026-08-26",
+        "temperature_c": 27.0,
+        "temp_max_c": 30.1,
+        "temp_min_c": 24.7,
+        "rainfall_mm": 0.6,
+        "et0_mm": 3.59
+      },
+      {
+        "date": "2026-08-27",
+        "temperature_c": 27.3,
+        "temp_max_c": 30.9,
+        "temp_min_c": 24.8,
+        "rainfall_mm": 0.8,
+        "et0_mm": 4.9
+      },
+      {
+        "date": "2026-08-28",
+        "temperature_c": 27.2,
+        "temp_max_c": 31.1,
+        "temp_min_c": 24.1,
+        "rainfall_mm": 0.9,
+        "et0_mm": 5.1
+      },
+      {
+        "date": "2026-08-29",
+        "temperature_c": 27.2,
+        "temp_max_c": 31.1,
+        "temp_min_c": 24.3,
+        "rainfall_mm": 1.3,
+        "et0_mm": 5.01
       }
     ]
   },
   "weather_status": "live",
   "satellite": {
     "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
-    "observation_date": "2026-06-01",
-    "red_reflectance": 0.5932,
-    "nir_reflectance": 0.6664,
-    "red_edge_reflectance": 0.6676,
-    "ndvi": 0.058,
+    "observation_date": "2026-06-17",
+    "observation_datetime": "2026-06-17T05:26:49.024000Z",
+    "red_reflectance": 0.1873,
+    "nir_reflectance": 0.2462,
+    "red_edge_reflectance": 0.2228,
+    "ndvi": 0.136,
     "crop_health": "Critical",
     "health_detail": "Sparse vegetation or significant stress",
-    "product_id": "S2B_MSIL2A_20260601T050649_R019_T43PGP_20260601T085146",
-    "cloud_cover": 23.692748,
-    "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_TCI_10m.tif",
-    "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B04_10m.tif",
-    "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B03_10m.tif",
-    "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B02_10m.tif",
-    "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R10m/T43PGP_20260601T050649_B08_10m.tif",
-    "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/P/GP/2026/06/01/S2B_MSIL2A_20260601T050649_N0512_R019_T43PGP_20260601T085146.SAFE/GRANULE/L2A_T43PGP_A048236_20260601T052424/IMG_DATA/R20m/T43PGP_20260601T050649_B05_20m.tif",
-    "latitude": 12.5794,
-    "longitude": 77.0422
+    "product_id": "S2B_MSIL2A_20260617T052649_R105_T43QFD_20260617T104156",
+    "cloud_cover": 27.653766,
+    "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_TCI_10m.tif",
+    "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B04_10m.tif",
+    "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B03_10m.tif",
+    "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B02_10m.tif",
+    "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B08_10m.tif",
+    "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R20m/T43QFD_20260617T052649_B05_20m.tif",
+    "latitude": 21.248,
+    "longitude": 75.972,
+    "trajectory": {
+      "dates": [
+        "2026-06-04",
+        "2026-06-07",
+        "2026-06-12",
+        "2026-06-17"
+      ],
+      "ndvi_values": [
+        0.103,
+        0.124,
+        0.128,
+        0.136
+      ],
+      "delta_ndvi": 0.033,
+      "days_elapsed": 13,
+      "slope_per_day": 0.00254,
+      "trajectory_state": "HIGH",
+      "trajectory_summary": "Severe vegetative stress: sharp NDVI decline over recent satellite passes.",
+      "pass_count": 4
+    },
+    "history": [
+      {
+        "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+        "observation_date": "2026-06-04",
+        "observation_datetime": "2026-06-04T05:32:41.024000Z",
+        "red_reflectance": 0.2135,
+        "nir_reflectance": 0.2626,
+        "red_edge_reflectance": 0.2505,
+        "ndvi": 0.103,
+        "crop_health": "Critical",
+        "health_detail": "Sparse vegetation or significant stress",
+        "product_id": "S2A_MSIL2A_20260604T053241_R105_T43QFD_20260604T090112",
+        "cloud_cover": 1.15846,
+        "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_TCI_10m.tif",
+        "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B04_10m.tif",
+        "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B03_10m.tif",
+        "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B02_10m.tif",
+        "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B08_10m.tif",
+        "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R20m/T43QFD_20260604T053241_B05_20m.tif",
+        "latitude": 21.248,
+        "longitude": 75.972
+      },
+      {
+        "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+        "observation_date": "2026-06-07",
+        "observation_datetime": "2026-06-07T05:26:39.024000Z",
+        "red_reflectance": 0.2156,
+        "nir_reflectance": 0.2764,
+        "red_edge_reflectance": 0.2434,
+        "ndvi": 0.124,
+        "crop_health": "Critical",
+        "health_detail": "Sparse vegetation or significant stress",
+        "product_id": "S2B_MSIL2A_20260607T052639_R105_T43QFD_20260607T091704",
+        "cloud_cover": 12.134461,
+        "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_TCI_10m.tif",
+        "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B04_10m.tif",
+        "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B03_10m.tif",
+        "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B02_10m.tif",
+        "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B08_10m.tif",
+        "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R20m/T43QFD_20260607T052639_B05_20m.tif",
+        "latitude": 21.248,
+        "longitude": 75.972
+      },
+      {
+        "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+        "observation_date": "2026-06-12",
+        "observation_datetime": "2026-06-12T05:26:41.025000Z",
+        "red_reflectance": 0.2276,
+        "nir_reflectance": 0.2942,
+        "red_edge_reflectance": 0.2603,
+        "ndvi": 0.128,
+        "crop_health": "Critical",
+        "health_detail": "Sparse vegetation or significant stress",
+        "product_id": "S2C_MSIL2A_20260612T052641_R105_T43QFD_20260612T102118",
+        "cloud_cover": 13.66436,
+        "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_TCI_10m.tif",
+        "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B04_10m.tif",
+        "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B03_10m.tif",
+        "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B02_10m.tif",
+        "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B08_10m.tif",
+        "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R20m/T43QFD_20260612T052641_B05_20m.tif",
+        "latitude": 21.248,
+        "longitude": 75.972
+      },
+      {
+        "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+        "observation_date": "2026-06-17",
+        "observation_datetime": "2026-06-17T05:26:49.024000Z",
+        "red_reflectance": 0.1873,
+        "nir_reflectance": 0.2462,
+        "red_edge_reflectance": 0.2228,
+        "ndvi": 0.136,
+        "crop_health": "Critical",
+        "health_detail": "Sparse vegetation or significant stress",
+        "product_id": "S2B_MSIL2A_20260617T052649_R105_T43QFD_20260617T104156",
+        "cloud_cover": 27.653766,
+        "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_TCI_10m.tif",
+        "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B04_10m.tif",
+        "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B03_10m.tif",
+        "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B02_10m.tif",
+        "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B08_10m.tif",
+        "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R20m/T43QFD_20260617T052649_B05_20m.tif",
+        "latitude": 21.248,
+        "longitude": 75.972
+      }
+    ]
   },
+  "satellite_history": [
+    {
+      "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+      "observation_date": "2026-06-04",
+      "observation_datetime": "2026-06-04T05:32:41.024000Z",
+      "red_reflectance": 0.2135,
+      "nir_reflectance": 0.2626,
+      "red_edge_reflectance": 0.2505,
+      "ndvi": 0.103,
+      "crop_health": "Critical",
+      "health_detail": "Sparse vegetation or significant stress",
+      "product_id": "S2A_MSIL2A_20260604T053241_R105_T43QFD_20260604T090112",
+      "cloud_cover": 1.15846,
+      "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_TCI_10m.tif",
+      "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B04_10m.tif",
+      "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B03_10m.tif",
+      "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B02_10m.tif",
+      "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R10m/T43QFD_20260604T053241_B08_10m.tif",
+      "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/04/S2A_MSIL2A_20260604T053241_N0512_R105_T43QFD_20260604T090112.SAFE/GRANULE/L2A_T43QFD_A057188_20260604T053243/IMG_DATA/R20m/T43QFD_20260604T053241_B05_20m.tif",
+      "latitude": 21.248,
+      "longitude": 75.972
+    },
+    {
+      "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+      "observation_date": "2026-06-07",
+      "observation_datetime": "2026-06-07T05:26:39.024000Z",
+      "red_reflectance": 0.2156,
+      "nir_reflectance": 0.2764,
+      "red_edge_reflectance": 0.2434,
+      "ndvi": 0.124,
+      "crop_health": "Critical",
+      "health_detail": "Sparse vegetation or significant stress",
+      "product_id": "S2B_MSIL2A_20260607T052639_R105_T43QFD_20260607T091704",
+      "cloud_cover": 12.134461,
+      "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_TCI_10m.tif",
+      "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B04_10m.tif",
+      "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B03_10m.tif",
+      "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B02_10m.tif",
+      "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R10m/T43QFD_20260607T052639_B08_10m.tif",
+      "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/07/S2B_MSIL2A_20260607T052639_N0512_R105_T43QFD_20260607T091704.SAFE/GRANULE/L2A_T43QFD_A048322_20260607T053600/IMG_DATA/R20m/T43QFD_20260607T052639_B05_20m.tif",
+      "latitude": 21.248,
+      "longitude": 75.972
+    },
+    {
+      "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+      "observation_date": "2026-06-12",
+      "observation_datetime": "2026-06-12T05:26:41.025000Z",
+      "red_reflectance": 0.2276,
+      "nir_reflectance": 0.2942,
+      "red_edge_reflectance": 0.2603,
+      "ndvi": 0.128,
+      "crop_health": "Critical",
+      "health_detail": "Sparse vegetation or significant stress",
+      "product_id": "S2C_MSIL2A_20260612T052641_R105_T43QFD_20260612T102118",
+      "cloud_cover": 13.66436,
+      "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_TCI_10m.tif",
+      "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B04_10m.tif",
+      "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B03_10m.tif",
+      "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B02_10m.tif",
+      "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R10m/T43QFD_20260612T052641_B08_10m.tif",
+      "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/12/S2C_MSIL2A_20260612T052641_N0512_R105_T43QFD_20260612T102118.SAFE/GRANULE/L2A_T43QFD_A009227_20260612T053607/IMG_DATA/R20m/T43QFD_20260612T052641_B05_20m.tif",
+      "latitude": 21.248,
+      "longitude": 75.972
+    },
+    {
+      "source": "Copernicus Sentinel-2 L2A via Microsoft Planetary Computer",
+      "observation_date": "2026-06-17",
+      "observation_datetime": "2026-06-17T05:26:49.024000Z",
+      "red_reflectance": 0.1873,
+      "nir_reflectance": 0.2462,
+      "red_edge_reflectance": 0.2228,
+      "ndvi": 0.136,
+      "crop_health": "Critical",
+      "health_detail": "Sparse vegetation or significant stress",
+      "product_id": "S2B_MSIL2A_20260617T052649_R105_T43QFD_20260617T104156",
+      "cloud_cover": 27.653766,
+      "true_color_path": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_TCI_10m.tif",
+      "red_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B04_10m.tif",
+      "green_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B03_10m.tif",
+      "blue_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B02_10m.tif",
+      "nir_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R10m/T43QFD_20260617T052649_B08_10m.tif",
+      "red_edge_asset_href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/FD/2026/06/17/S2B_MSIL2A_20260617T052649_N0512_R105_T43QFD_20260617T104156.SAFE/GRANULE/L2A_T43QFD_A048465_20260617T053555/IMG_DATA/R20m/T43QFD_20260617T052649_B05_20m.tif",
+      "latitude": 21.248,
+      "longitude": 75.972
+    }
+  ],
+  "satellite_trajectory": {
+    "dates": [
+      "2026-06-04",
+      "2026-06-07",
+      "2026-06-12",
+      "2026-06-17"
+    ],
+    "ndvi_values": [
+      0.103,
+      0.124,
+      0.128,
+      0.136
+    ],
+    "delta_ndvi": 0.033,
+    "days_elapsed": 13,
+    "slope_per_day": 0.00254,
+    "trajectory_state": "HIGH",
+    "trajectory_summary": "Severe vegetative stress: sharp NDVI decline over recent satellite passes.",
+    "pass_count": 4
+  },
+  "satellite_status": "live",
   "assessment": {
-    "risk": "High",
-    "cause": "Possible water-related crop stress",
-    "evidence": "Low modelled soil moisture estimate and low NDVI",
-    "recommendation": "Verify field soil moisture and consider irrigation according to crop requirements."
+    "risk": "Medium",
+    "cause": "Vegetation stress requires inspection",
+    "evidence": "NDVI is below the configured healthy threshold",
+    "recommendation": "Inspect the study area for crop stress and compare with field observations."
+  },
+  "crop_stress_ml": {
+    "prediction": "high_stress",
+    "probabilities": {
+      "healthy": 0.305,
+      "high_stress": 0.545,
+      "low_stress": 0.15
+    },
+    "features": {
+      "ndvi": 0.136,
+      "red_reflectance": 0.1873,
+      "nir_reflectance": 0.2462,
+      "red_edge_reflectance": 0.2228
+    },
+    "feature_importances": {
+      "ndvi": 0.2928,
+      "red_reflectance": 0.2377,
+      "nir_reflectance": 0.218,
+      "red_edge_reflectance": 0.2515
+    },
+    "classes": [
+      "healthy",
+      "high_stress",
+      "low_stress"
+    ],
+    "confidence": 0.545
+  },
+  "disease_risk": {
+    "disease_risk_score": 58.0,
+    "risk_level": "High",
+    "primary_disease": "Sigatoka Leaf Spot (Mycosphaerella musicola)",
+    "secondary_disease": "Anthracnose",
+    "favourability_factors": [
+      "Temperature (28.4\u00b0C) is in the optimal pathogen incubation range (24\u201334\u00b0C)",
+      "Elevated humidity (72%) provides moderate infection favourability",
+      "High VPD (1.08 kPa) promotes canopy drying, reducing infection risk",
+      "Recent rainfall (10.3 mm in past 7 days) elevated microclimate humidity"
+    ],
+    "sporulation_window_active": true,
+    "rain_24h_mm": 0.4,
+    "rain_7d_mm": 10.3,
+    "vpd_kpa": 1.083,
+    "advisory_tip": "Microclimate is conducive to Sigatoka Leaf Spot (Mycosphaerella musicola). Monitor field canopy closely and prepare preventive fungicide spray if rain continues."
+  },
+  "pest_risk": {
+    "pest_risk_score": 100.0,
+    "risk_level": "Severe",
+    "primary_pest": "Banana Aphid (Pentalonia nigronervosa) & Thrips",
+    "secondary_pest": "Rhizome Weevil",
+    "conducive_factors": [
+      "Temperature (28.4\u00b0C) is in the optimal insect metabolic and reproductive range (24\u201333\u00b0C)",
+      "Relative humidity (72%) is ideal for sucking pest survival and egg hatching",
+      "Declining NDVI trend (\u0394NDVI: +0.033) indicates compromised crop vigor, lowering natural pest tolerance",
+      "Dry canopy conditions with no washing rainfall permit uninterrupted pest feeding"
+    ],
+    "pest_advisory": "High climate suitability for Banana Aphid (Pentalonia nigronervosa) & Thrips. Install yellow/blue sticky traps and inspect shoot tips/foliage for nymphs."
+  },
+  "water_stress": {
+    "water_stress_score": 15.9,
+    "cwsi": 0.453,
+    "soil_water_status": "Adequate Moisture Reserve",
+    "available_water_percent": 54.7,
+    "rootzone_moisture_m3_m3": 0.2385,
+    "surface_moisture_m3_m3": 0.1915,
+    "water_advisory": "Adequate moisture reserve in the root zone. Continue standard irrigation monitoring.",
+    "stress_evidence": "Root-zone moisture (0.238 m\u00b3/m\u00b3) is safely above the depletion threshold.",
+    "field_capacity_m3_m3": 0.32,
+    "wilting_point_m3_m3": 0.14
+  },
+  "early_warning": {
+    "composite_risk_score": 59.2,
+    "alert_level": "Elevated",
+    "alert_badge": "\ud83d\udfe0 ELEVATED RISK",
+    "trajectory_state": "HIGH",
+    "primary_hazard": "Pest Climate Suitability",
+    "primary_hazard_score": 100.0,
+    "what": "Active elevated early warning for Horticulture: Banana (Vegetative / Bunch Formation) in Raver Banana Agricultural Study Area. The primary driver is Pest Climate Suitability (Banana Aphid (Pentalonia nigronervosa) & Thrips) with a risk index of 100%. Temporal satellite analysis indicates a 'HIGH' trajectory over the last 13 days.",
+    "why": [
+      "\ud83d\udef0\ufe0f Satellite: Sentinel-2 L2A on 2026-06-17 recorded NDVI = 0.136 (Critical). Multi-date trajectory: \u0394NDVI = +0.033 across 4 cloud-free passes.",
+      "\ud83c\udf26\ufe0f Weather: Temperature 28.4\u00b0C, Relative Humidity 72%, VPD 1.083 kPa, 24h Rain 0.4 mm.",
+      "\ud83d\udca7 Soil: Root-zone moisture 0.238 m\u00b3/m\u00b3 (CWSI: 0.45) \u2014 Adequate Moisture Reserve.",
+      "\ud83e\udde0 Spectral AI: Random Forest baseline classified current bands as 'High Stress' with 54.5% confidence.",
+      "\ud83e\udda0 Disease factor: Temperature (28.4\u00b0C) is in the optimal pathogen incubation range (24\u201334\u00b0C).",
+      "\ud83e\udda0 Disease factor: Elevated humidity (72%) provides moderate infection favourability.",
+      "\ud83d\udc1b Pest factor: Temperature (28.4\u00b0C) is in the optimal insect metabolic and reproductive range (24\u201333\u00b0C)."
+    ],
+    "evidence_trail": [
+      "\ud83d\udef0\ufe0f Satellite: Sentinel-2 L2A on 2026-06-17 recorded NDVI = 0.136 (Critical). Multi-date trajectory: \u0394NDVI = +0.033 across 4 cloud-free passes.",
+      "\ud83c\udf26\ufe0f Weather: Temperature 28.4\u00b0C, Relative Humidity 72%, VPD 1.083 kPa, 24h Rain 0.4 mm.",
+      "\ud83d\udca7 Soil: Root-zone moisture 0.238 m\u00b3/m\u00b3 (CWSI: 0.45) \u2014 Adequate Moisture Reserve.",
+      "\ud83e\udde0 Spectral AI: Random Forest baseline classified current bands as 'High Stress' with 54.5% confidence.",
+      "\ud83e\udda0 Disease factor: Temperature (28.4\u00b0C) is in the optimal pathogen incubation range (24\u201334\u00b0C).",
+      "\ud83e\udda0 Disease factor: Elevated humidity (72%) provides moderate infection favourability.",
+      "\ud83d\udc1b Pest factor: Temperature (28.4\u00b0C) is in the optimal insect metabolic and reproductive range (24\u201333\u00b0C)."
+    ],
+    "farmer_actions": [
+      "Microclimate is conducive to Sigatoka Leaf Spot (Mycosphaerella musicola). Monitor field canopy closely and prepare preventive fungicide spray if rain continues.",
+      "Adequate moisture reserve in the root zone. Continue standard irrigation monitoring.",
+      "High climate suitability for Banana Aphid (Pentalonia nigronervosa) & Thrips. Install yellow/blue sticky traps and inspect shoot tips/foliage for nymphs.",
+      "Perform visual scouting on 10 random plants across the plot, checking lower leaf surfaces and root crowns."
+    ],
+    "officer_actions": [
+      "Flag Raver cluster on the Regional Risk Map as \ud83d\udfe0 ELEVATED RISK.",
+      "Schedule a field verification visit for Raver Banana Agricultural Study Area to confirm Pest Climate Suitability.",
+      "Cross-reference microclimate station data with neighboring panchayat / KVK stations."
+    ],
+    "expert_actions": [
+      "Review Sentinel-2 B04/B08/B05 reflectance curves for Raver Banana Agricultural Study Area to check for spectral red-edge shifts.",
+      "Validate whether local microclimate triggers warrant an official ICAR / University Agro-Advisory broadcast.",
+      "Inspect ground photos submitted via Quick Crop Check to verify pathogen identification."
+    ]
   }
 }

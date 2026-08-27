@@ -1,11 +1,29 @@
 {
-  "name": "Maddur Agricultural Study Area",
-  "latitude": 12.5794,
-  "longitude": 77.0422,
-  "district": "Mandya",
-  "state": "Karnataka",
+  "id": "jalgaon",
+  "name": "Raver Banana Agricultural Study Area",
+  "taluka": "Raver",
+  "district": "Jalgaon",
+  "state": "Maharashtra",
   "country": "India",
-  "crop_label": "Demonstration crop assumption: paddy",
-  "field_area_hectares": null,
-  "boundary": null
+  "latitude": 21.248,
+  "longitude": 75.972,
+  "crop_name": "Banana",
+  "crop_variety": "Grand Naine (G9)",
+  "crop_type": "Cash Crop / Fruit",
+  "crop_label": "Horticulture: Banana (Vegetative / Bunch Formation)",
+  "season": "Annual / Mrig Bahar",
+  "field_area_hectares": 2.0,
+  "soil_type": "Deep Black Clayey Soil (Deep Vertisol)",
+  "irrigation_type": "Drip & Micro-sprinkler",
+  "primary_vulnerabilities": [
+    "Sigatoka Leaf Spot",
+    "High Temperature Heat Stress (>40\u00b0C)",
+    "Soil Moisture Deficit"
+  ],
+  "key_thresholds": {
+    "favourable_temp_min": 25.0,
+    "favourable_temp_max": 38.0,
+    "favourable_humidity_min": 75.0,
+    "critical_soil_moisture_dry": 0.18
+  }
 }
